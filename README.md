@@ -6,7 +6,7 @@ Debian/Ubuntu 安装包与 AppImage。构建脚本默认从阿里云官方下载
 
 当前固定支持：
 
-- Alibaba Cloud Client 2.3.6
+- Alibaba Cloud Client 2.3.18
 - Electron 19.1.9
 - Linux x86_64
 - Arch/Manjaro `.pkg.tar.zst`、Debian/Ubuntu `.deb` 与 AppImage
@@ -28,7 +28,7 @@ Ubuntu 24.04 构建时请安装 `7zip` 包（提供 `7zz`）；旧版 `p7zip-ful
 
 ## 使用
 
-不带参数时会从官方默认地址下载并缓存 DMG：
+不带参数时会从阿里云北京区域的官方下载源下载并缓存固定的 2.3.18 DMG：
 
 ```bash
 make build-app
@@ -41,20 +41,22 @@ APPIMAGETOOL=/path/to/appimagetool make appimage
 也可以通过 `DMG=/path/to/file.dmg` 使用本地文件；设置 `REFRESH_DMG=1` 会刷新
 缓存。默认下载地址可通过 `DMG_URL` 覆盖。
 
+默认源使用固定版本文件，避免上游 `latest` 更新后与本项目支持的版本不一致。
+
 运行 `make package` 会同时构建三种格式。输出位于 `dist/`：
 
-- `alibaba-cloud-client-2.3.6-2-x86_64.pkg.tar.zst`
-- `alibaba-cloud-client_2.3.6-2_amd64.deb`
-- `Alibaba_Cloud_Client-2.3.6-x86_64.AppImage`
+- `alibaba-cloud-client-2.3.18-1-x86_64.pkg.tar.zst`
+- `alibaba-cloud-client_2.3.18-1_amd64.deb`
+- `Alibaba_Cloud_Client-2.3.18-x86_64.AppImage`
 
-推送形如 `v2.3.6-2` 的标签时，[GitHub Actions](.github/workflows/release.yml)
+推送形如 `v2.3.18-1` 的标签时，[GitHub Actions](.github/workflows/release.yml)
 会在 Ubuntu runner 上构建 `.deb` 和 AppImage，并上传到对应 GitHub Release。
 Arch/Manjaro 包继续使用 `make pacman` 在 Arch 系环境中构建。
 
 安装 pacman 包：
 
 ```bash
-sudo pacman -U dist/alibaba-cloud-client-2.3.6-2-x86_64.pkg.tar.zst
+sudo pacman -U dist/alibaba-cloud-client-2.3.18-1-x86_64.pkg.tar.zst
 ```
 
 AUR 用户也可以安装二进制包：

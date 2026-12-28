@@ -10,7 +10,7 @@ const https = require("node:https");
 const { patchBundle, modulePatches, locateEvalModule } = require("./patch-linux.js");
 
 const httpTarget = "./target/main/local/HttpClient.js";
-const httpFixture = fs.readFileSync(path.join(__dirname, "../tests/fixtures/http-client-2.3.6.js"), "utf8");
+const httpFixture = fs.readFileSync(path.join(__dirname, "../tests/fixtures/http-client-2.3.18.js"), "utf8");
 
 function fixtureSource(modulePatch) {
   if (modulePatch.target === httpTarget) return httpFixture;

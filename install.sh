@@ -6,11 +6,11 @@ REPO_DIR="$SCRIPT_DIR"
 . "$REPO_DIR/scripts/lib/common.sh"
 . "$REPO_DIR/scripts/lib/node-runtime.sh"
 
-EXPECTED_APP_VERSION="2.3.6"
+EXPECTED_APP_VERSION="2.3.18"
 EXPECTED_ELECTRON_VERSION="19.1.9"
 BETTER_SQLITE3_VERSION="12.5.0"
 NODE_PTY_VERSION="1.1.0-beta35"
-DEFAULT_DMG_URL="https://aliyun-client-assist.oss-accelerate.aliyuncs.com/client/releases/darwin/x64/alibaba-cloud-client-latest.dmg"
+DEFAULT_DMG_URL="https://aliyun-client-assist-cn-beijing.oss-cn-beijing.aliyuncs.com/client/releases/darwin/x64/alibaba-cloud-client-2.3.18.dmg"
 
 WORK_DIR="${ALIBABA_WORK_DIR:-$REPO_DIR/build/work}"
 CACHE_DIR="${ALIBABA_CACHE_DIR:-${XDG_CACHE_HOME:-$HOME/.cache}/alibaba-cloud-client-linux}"

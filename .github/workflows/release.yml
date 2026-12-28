@@ -54,9 +54,9 @@ jobs:
         run: |
           if ! gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
             gh release create "$GITHUB_REF_NAME" \
-              --title "Alibaba Cloud Client Linux 2.3.6-2" \
-              --notes "Unofficial Linux packages converted from the official Alibaba Cloud Client 2.3.6 macOS DMG."
+              --title "Alibaba Cloud Client Linux 2.3.18-1" \
+              --notes "Unofficial Linux packages converted from the official Alibaba Cloud Client 2.3.18 macOS DMG."
           fi
           gh release upload "$GITHUB_REF_NAME" --clobber \
-            dist/alibaba-cloud-client_2.3.6-2_amd64.deb \
-            dist/Alibaba_Cloud_Client-2.3.6-x86_64.AppImage
+            dist/alibaba-cloud-client_2.3.18-1_amd64.deb \
+            dist/Alibaba_Cloud_Client-2.3.18-x86_64.AppImage

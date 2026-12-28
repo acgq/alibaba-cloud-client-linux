@@ -1,7 +1,7 @@
 pkgbase = alibaba-cloud-client-bin
 	pkgdesc = Alibaba Cloud Client for Linux (unofficial binary conversion)
-	pkgver = 2.3.6
-	pkgrel = 2
+	pkgver = 2.3.18
+	pkgrel = 1
 	url = https://github.com/acgq/alibaba-cloud-client-linux
 	arch = x86_64
 	license = custom:upstream
@@ -16,11 +16,11 @@ pkgbase = alibaba-cloud-client-bin
 	depends = mesa
 	depends = nss
 	optdepends = xdg-utils: desktop integration helpers
-	provides = alibaba-cloud-client=2.3.6
+	provides = alibaba-cloud-client=2.3.18
 	conflicts = alibaba-cloud-client
-	noextract = alibaba-cloud-client-2.3.6-2-x86_64.pkg.tar.zst
+	noextract = alibaba-cloud-client-2.3.18-1-x86_64.pkg.tar.zst
 	options = !strip
-	source = https://github.com/acgq/alibaba-cloud-client-linux/releases/download/v2.3.6-2/alibaba-cloud-client-2.3.6-2-x86_64.pkg.tar.zst
-	sha256sums = df9f75e1e812adb9983f048fb7084447518b84b2af086930207762687ece4d0f
+	source = https://github.com/acgq/alibaba-cloud-client-linux/releases/download/v2.3.18-1/alibaba-cloud-client-2.3.18-1-x86_64.pkg.tar.zst
+	sha256sums = e3755ddc3efa2ee10616ec2f89dbce3574c5ccac4f3d42859d3a0580bc964100
 
 pkgname = alibaba-cloud-client-bin

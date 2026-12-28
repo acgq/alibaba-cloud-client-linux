@@ -2,7 +2,7 @@ SHELL := bash
 .SHELLFLAGS := -eu -o pipefail -c
 
 DMG ?=
-DMG_URL ?= https://aliyun-client-assist.oss-accelerate.aliyuncs.com/client/releases/darwin/x64/alibaba-cloud-client-latest.dmg
+DMG_URL ?= https://aliyun-client-assist-cn-beijing.oss-cn-beijing.aliyuncs.com/client/releases/darwin/x64/alibaba-cloud-client-2.3.18.dmg
 REFRESH_DMG ?= 0
 APP_DIR := $(CURDIR)/alibaba-cloud-client-app
 

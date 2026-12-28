@@ -1,4 +1,4 @@
-// Unmodified HttpClient module from Alibaba Cloud Client 2.3.6, used to test
+// Unmodified HttpClient module from Alibaba Cloud Client 2.3.18, used to test
 // the Linux patch against the upstream request, proxy and error handling.
 var __awaiter = (this && this.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }

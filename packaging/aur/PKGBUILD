@@ -1,6 +1,6 @@
 pkgname=alibaba-cloud-client-bin
-pkgver=2.3.6
-pkgrel=2
+pkgver=2.3.18
+pkgrel=1
 pkgdesc='Alibaba Cloud Client for Linux (unofficial binary conversion)'
 arch=('x86_64')
 url='https://github.com/acgq/alibaba-cloud-client-linux'
@@ -23,7 +23,7 @@ conflicts=('alibaba-cloud-client')
 options=('!strip')
 source=("https://github.com/acgq/alibaba-cloud-client-linux/releases/download/v${pkgver}-${pkgrel}/alibaba-cloud-client-${pkgver}-${pkgrel}-x86_64.pkg.tar.zst")
 noextract=("alibaba-cloud-client-${pkgver}-${pkgrel}-x86_64.pkg.tar.zst")
-sha256sums=('df9f75e1e812adb9983f048fb7084447518b84b2af086930207762687ece4d0f')
+sha256sums=('e3755ddc3efa2ee10616ec2f89dbce3574c5ccac4f3d42859d3a0580bc964100')
 
 package() {
   bsdtar --no-same-owner \

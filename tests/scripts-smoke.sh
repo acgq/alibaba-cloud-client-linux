@@ -4,10 +4,10 @@ set -Eeuo pipefail
 REPO_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 
 make -s -C "$REPO_DIR" help >/dev/null
-grep -q '^pkgver=2.3.6$' "$REPO_DIR/packaging/PKGBUILD"
-grep -q '^pkgrel=2$' "$REPO_DIR/packaging/PKGBUILD"
+grep -q '^pkgver=2.3.18$' "$REPO_DIR/packaging/PKGBUILD"
+grep -q '^pkgrel=1$' "$REPO_DIR/packaging/PKGBUILD"
 grep -q '^Exec=alibaba-cloud-client %U$' "$REPO_DIR/packaging/alibaba-cloud-client.desktop"
-grep -q '^DEFAULT_DMG_URL="https://aliyun-client-assist.oss-accelerate.aliyuncs.com/client/releases/darwin/x64/alibaba-cloud-client-latest.dmg"$' "$REPO_DIR/install.sh"
+grep -q '^DEFAULT_DMG_URL="https://aliyun-client-assist-cn-beijing.oss-cn-beijing.aliyuncs.com/client/releases/darwin/x64/alibaba-cloud-client-2.3.18.dmg"$' "$REPO_DIR/install.sh"
 grep -q '^deb:' "$REPO_DIR/Makefile"
 grep -q -- '--no-sandbox' "$REPO_DIR/launcher/start.sh.template"
 
